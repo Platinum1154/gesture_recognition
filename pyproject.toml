@@ -11,6 +11,7 @@ dependencies = [
 
 [project.scripts]
 hand-detect = "mediapipe_hand_demo:main"
+hand-gesture = "mediapipe_hand_demo.gesture_demo:main"
 
 [build-system]
 requires = ["hatchling"]
